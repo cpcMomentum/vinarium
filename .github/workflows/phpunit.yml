@@ -74,7 +74,7 @@ jobs:
       # wenn Packagist eine ocp-Version nicht kennt. Ausgaben unveraendert:
       # steps.derive.outputs.ocp und .uebersprungen.
       - name: NC-Versionen aus info.xml ableiten
-        uses: cpcMomentum/nc-app-tooling/.github/actions/ocp-versionen@v1.17.0
+        uses: cpcMomentum/nc-app-tooling/.github/actions/ocp-versionen@v1.25.0
         id: derive
         with:
           php-version: ${{ matrix.php-version }}
