@@ -8,6 +8,7 @@ und dieses Projekt folgt [Semantic Versioning](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Changed
+- Wartung: nc-app-tooling 1.31.0.
 - Wartung: nc-app-tooling 1.30.0
 
 ## [0.6.0] - 2026-11-26
